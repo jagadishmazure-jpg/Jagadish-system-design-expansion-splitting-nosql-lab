@@ -1,0 +1,9 @@
+[project]
+name="jagadish-system-design-expansion-splitting-nosql-lab"
+version="0.1.0"
+description="Offline lab: consistent hashing with virtual nodes, shard-key hotspot checks, and tiny key-value, document, wide-column and graph stores."
+requires-python=">=3.10"
+dependencies=[]
+
+[tool.pytest.ini_options]
+testpaths=["tests"]
